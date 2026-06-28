@@ -1,0 +1,749 @@
+/* ==========================================================================
+   1. LOGIN PAGE STYLING
+   ========================================================================== */
+
+.login-page-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  background-color: var(--bg-app);
+}
+
+.simple-login-card {
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: var(--shadow-md);
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.login-card-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.portal-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.portal-logo stroke {
+  stroke: var(--primary);
+}
+
+.portal-logo span {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-main);
+  letter-spacing: -0.3px;
+}
+
+.login-card-header p {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.simple-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-alert {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.alert-danger {
+  background-color: var(--danger-light);
+  border: 1px solid rgba(220, 38, 38, 0.2);
+  color: var(--danger);
+}
+
+.simple-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.simple-form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-body);
+}
+
+.icon-input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inner-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.icon-input-container input {
+  width: 100%;
+  padding: 10px 12px 10px 36px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background-color: var(--bg-input);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.icon-input-container input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.eye-toggle-btn {
+  position: absolute;
+  right: 12px;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  padding: 2px;
+}
+
+.eye-toggle-btn:hover {
+  color: var(--text-main);
+}
+
+.remember-row {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  text-align: left;
+}
+
+.simple-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  color: var(--text-muted);
+}
+
+.simple-checkbox-label input {
+  cursor: pointer;
+}
+
+.simple-submit-btn {
+  width: 100%;
+  background-color: var(--primary);
+  color: var(--text-white);
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.simple-submit-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+.simple-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.simple-demo-box {
+  margin-top: 24px;
+  border-top: 1px solid var(--border-light);
+  padding-top: 18px;
+  text-align: left;
+}
+
+.demo-box-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.demo-box-header span {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.demo-box-header button {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.demo-box-header button:hover {
+  text-decoration: underline;
+}
+
+.demo-box-body {
+  background-color: var(--primary-light);
+  border: 1px solid rgba(37, 99, 235, 0.1);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.demo-box-body span {
+  color: var(--text-muted);
+  width: 65px;
+  display: inline-block;
+}
+
+.demo-box-body code {
+  color: var(--text-main);
+  font-weight: 600;
+  font-family: ui-monospace, monospace;
+}
+
+
+/* ==========================================================================
+   2. DASHBOARD NAVBAR & CONTENT
+   ========================================================================== */
+
+.dashboard-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--bg-app);
+}
+
+.simple-navbar {
+  height: 60px;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar-brand strong {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.navbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar-user-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-body);
+}
+
+.badge-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--primary-light);
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(37, 99, 235, 0.1);
+}
+
+.navbar-logout-btn {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--danger);
+  padding: 6px 12px;
+  border-radius: 6px;
+  background-color: var(--danger-light);
+  transition: background-color var(--transition-fast);
+}
+
+.navbar-logout-btn:hover {
+  background-color: #fecaca;
+}
+
+/* Dashboard core layout */
+.simple-dashboard-content {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.welcome-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+
+.welcome-row h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.welcome-row p {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.btn-export-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text-body);
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.btn-export-top:hover {
+  background-color: var(--bg-app);
+}
+
+/* Stats grid */
+.simple-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.simple-stat-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast);
+}
+
+.simple-stat-card:hover {
+  transform: translateY(-1px);
+}
+
+.card-lbl-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.card-lbl {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.card-lbl-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+}
+
+.icon-rev { background-color: var(--success-light); color: var(--success); }
+.icon-users { background-color: var(--primary-light); color: var(--primary); }
+.icon-latency { background-color: var(--warning-light); color: var(--warning); }
+
+.simple-stat-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.trend-text {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.text-pos { color: var(--success); }
+
+
+/* ==========================================================================
+   3. CHARTS & FORMS GRID
+   ========================================================================== */
+
+.chart-and-info-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .chart-and-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.simple-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+
+.chart-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.chart-card-header h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.chart-card-header p {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.chart-period-tabs {
+  background-color: var(--bg-app);
+  padding: 2px;
+  border-radius: 6px;
+  display: flex;
+  gap: 2px;
+}
+
+.chart-period-tabs button {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.chart-period-tabs button.active {
+  background-color: var(--bg-card);
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.simple-chart-canvas {
+  height: 140px;
+}
+
+/* Add Transaction Inline Form */
+.add-entry-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.add-entry-card p {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.inline-add-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-group-item input,
+.form-group-row input,
+.form-group-row select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  background-color: var(--bg-app);
+  transition: border-color var(--transition-fast);
+}
+
+.form-group-item input:focus,
+.form-group-row input:focus,
+.form-group-row select:focus {
+  border-color: var(--primary);
+  background-color: var(--bg-card);
+}
+
+.form-group-row {
+  display: flex;
+  gap: 8px;
+}
+
+.form-add-btn {
+  background-color: var(--primary);
+  color: var(--text-white);
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  transition: background-color var(--transition-fast);
+}
+
+.form-add-btn:hover {
+  background-color: var(--primary-hover);
+}
+
+
+/* ==========================================================================
+   4. TRANSACTION LEDGER TABLE
+   ========================================================================== */
+
+.ledger-table-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ledger-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.ledger-card-header h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.ledger-card-header p {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.ledger-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 260px;
+  width: 100%;
+}
+
+.search-box-icon {
+  position: absolute;
+  left: 10px;
+  color: var(--text-muted);
+}
+
+.ledger-search-box input {
+  width: 100%;
+  padding: 6px 10px 6px 30px;
+  border: 1px solid var(--border-light);
+  border-radius: 6px;
+  font-size: 13px;
+  outline: none;
+  background-color: var(--bg-app);
+  transition: border-color var(--transition-fast);
+}
+
+.ledger-search-box input:focus {
+  border-color: var(--primary);
+  background-color: var(--bg-card);
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 8px;
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1;
+}
+
+.ledger-table-wrapper {
+  overflow-x: auto;
+}
+
+.simple-ledger-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.simple-ledger-table th,
+.simple-ledger-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.simple-ledger-table th {
+  font-weight: 600;
+  color: var(--text-muted);
+  background-color: var(--bg-app);
+}
+
+.simple-ledger-table tbody tr:hover {
+  background-color: var(--primary-light);
+}
+
+.col-txid {
+  font-family: ui-monospace, monospace;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.col-customer {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.col-amount {
+  font-weight: 600;
+}
+
+.lbl-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.badge-paid { background-color: var(--success-light); color: var(--success); }
+.badge-pending { background-color: var(--warning-light); color: var(--warning); }
+.badge-refunded { background-color: var(--danger-light); color: var(--danger); }
+
+.table-empty-row {
+  text-align: center;
+  padding: 24px !important;
+  color: var(--text-muted);
+}
+
+/* Recent Activity Card Styles */
+.recent-activity-card h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.recent-activity-card p {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.activity-card-header {
+  margin-bottom: 16px;
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.activity-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.activity-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--primary-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.activity-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+}
+
+.activity-text {
+  font-size: 13px;
+  color: var(--text-body);
+  margin: 0;
+}
+
+.activity-text strong {
+  color: var(--text-main);
+}
+
+.activity-time {
+  font-size: 11px;
+  color: var(--text-muted);
+}
